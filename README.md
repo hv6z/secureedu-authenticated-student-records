@@ -4,7 +4,7 @@
 
 Hệ thống quản lý hồ sơ sinh viên có mã hóa và kiểm chứng toàn vẹn, xây dựng bằng Python, Flask và SQLite.
 
-![Python 3.12](https://img.shields.io/badge/Python-3.12-2563EB) ![Tests](https://img.shields.io/badge/tests-117%20passed-16A34A) ![Coverage](https://img.shields.io/badge/coverage-90.82%25-16A34A) ![UI](https://img.shields.io/badge/UI-responsive-1E3A5F)
+![Python 3.12](https://img.shields.io/badge/Python-3.12-2563EB) ![Tests](https://img.shields.io/badge/tests-118%20passed-16A34A) ![Coverage](https://img.shields.io/badge/coverage-90.90%25-16A34A) ![UI](https://img.shields.io/badge/UI-responsive-1E3A5F)
 
 > **Trạng thái:** proof-of-concept phục vụ nghiên cứu. Mỗi block có HMAC từ khóa audit tách miền và head mới nhất được checkpoint ngoài SQLite. Hệ thống **không phải mạng blockchain phân tán**; checkpoint phải được đặt trên miền lưu trữ mà DB writer không thể sửa. Hệ thống chưa có KMS/HSM và chưa phù hợp để triển khai với dữ liệu sinh viên thật.
 
@@ -29,8 +29,8 @@ Mã sinh viên không được lưu ở dạng rõ. Hệ thống dẫn xuất m�
 
 | Hạng mục | Kết quả cập nhật ngày 27/09/2026 |
 |---|---|
-| Kiểm thử tự động | 117/117 đạt |
-| Độ bao phủ mã nguồn | 90,82%; ngưỡng bắt buộc ≥ 90% |
+| Kiểm thử tự động | 118/118 đạt |
+| Độ bao phủ mã nguồn | 90,90%; ngưỡng bắt buộc ≥ 90% |
 | Kiểm tra cú pháp Python | Đạt |
 | Cài đặt từ `requirements-lock.txt` | Đạt trên Python 3.12 |
 | Thử can thiệp, 13 kịch bản × 30 lần | Từ chối 390/390 trạng thái bị sửa; gồm 210 lần thử DB writer thích nghi |
